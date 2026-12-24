@@ -211,7 +211,7 @@ html.js .filters{display:flex}
 .cert .thumb{display:block;line-height:0;aspect-ratio:auto;border-bottom:0;background:none;overflow:visible}
 .cert .thumb.empty{visibility:hidden}
 .cert .thumb a{display:block;line-height:0}
-.cert .thumb img{width:64px;height:46px;object-fit:cover;border:1px solid var(--line);border-radius:3px;display:block;background:var(--paper-2);transition:transform .16s ease,border-color .16s ease}
+.cert .thumb img{width:64px;height:46px;object-fit:contain;border:1px solid var(--line);border-radius:3px;display:block;background:#fff;transition:transform .16s ease,border-color .16s ease}
 .cert .thumb a:hover img,.cert .thumb a:focus-visible img{transform:scale(1.07);border-color:var(--accent)}
 .lightbox{position:fixed;inset:0;z-index:9999;display:none;align-items:center;justify-content:center;padding:28px;background:rgba(10,14,20,.88)}
 .lightbox.open{display:flex}
@@ -226,7 +226,7 @@ body.lb-open header{visibility:hidden}
   .cert.head{display:none}
   .cert .thumb.empty{display:none}
   .cert .thumb{margin-bottom:6px}
-  .cert .thumb img{width:96px;height:66px}
+  .cert .thumb img{width:104px;height:74px}
 
   .cert .h{text-align:left}
 }
