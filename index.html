@@ -1,178 +1,399 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script>document.documentElement.classList.add("js")</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mohamed Nasrallah | Computer Science student heading toward cloud engineering</title>
-<meta name="description" content="Mohamed Nasrallah, Computer Science student at Innovation University heading toward cloud engineering. AWS, Linux and networking projects.">
-<meta property="og:title" content="Mohamed Nasrallah">
-<meta property="og:description" content="Computer Science student heading toward cloud engineering.">
+<title>Mohamed Nasrallah · AWS · Linux · Networking — cloud engineering</title>
+<meta name="description" content="Mohamed Nasrallah — Computer Science student at Innovation University, working toward cloud engineering. AWS architecture, Linux, networking and database projects.">
+<meta name="theme-color" content="#ffffff">
+<script>(function(){try{var s=localStorage.getItem("theme");if(s==="dark"||(!s&&window.matchMedia("(prefers-color-scheme:dark)").matches)){document.documentElement.setAttribute("data-theme","dark");}}catch(e){}})();</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23ffffff'/%3E%3Crect x='0.5' y='0.5' width='31' height='31' fill='none' stroke='%23101114'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='18' fill='%23101114' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<meta property="og:title" content="Mohamed Nasrallah — cloud engineering">
+<meta property="og:description" content="Computer Science student at Innovation University working toward cloud engineering: AWS, Linux, networking.">
 <meta property="og:image" content="profile.jpg">
 <meta property="og:type" content="profile">
-<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<main class="wrap">
+<a class="skip" href="#main">Skip to content</a>
 
-  <section class="hero">
-    <img class="avatar" src="profile.jpg" alt="Mohamed Nasrallah" width="136" height="136">
-    <div class="hero-text">
-      <h1>Mohamed Nasrallah</h1>
-      <p class="tagline">Computer Science student heading toward cloud engineering.</p>
-      <p class="hero-meta">AWS &middot; Linux &middot; Networking</p>
-      <p class="hero-links"><a href="#projects">Projects</a><span class="dot">&middot;</span><a href="#contact">Contact</a></p>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top">Mohamed Nasrallah <i>Cloud Engineering</i></a>
+    <nav aria-label="Sections">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#work">Projects</a></li>
+        <li><a href="#credentials">Certificates</a></li>
+        <li><a href="#community">Community</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="tools">
+      <a class="nav-cta" href="mailto:mohamednasrallah360@gmail.com">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+        <span>Email</span>
+      </a>
+      <button class="switch" id="theme-btn" type="button" aria-pressed="false" aria-label="Switch to dark mode" title="Switch to dark mode">
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a6.6 6.6 0 0 0 9.8 9.8Z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg>
+      </button>
     </div>
-  </section>
+  </div>
+</header>
 
-  <section id="about">
-    <h2>About</h2>
-    <p>I'm in my second year of a Computer Science degree at the Faculty of Computers and Information Technology (FCIT), Innovation University, and I'm working toward cloud engineering.</p>
-    <p>Most of what I know has come from taking coursework further than it needed to go: a highly available web architecture on AWS that I stress-tested until I found what was stopping it from scaling, multi-site networks built in Cisco Packet Tracer, and Linux servers run from the command line. I'm looking for an internship or training placement in cloud engineering and infrastructure.</p>
-    <p class="small">Arabic is my first language; my English is intermediate.</p>
-  </section>
-
-  <section id="skills">
-    <h2>Skills</h2>
-    <dl class="skills">
-      <div class="skill-row">
-        <dt>Cloud (AWS)</dt>
-        <dd>EC2, S3, VPC, IAM, RDS, CloudWatch, SNS, CloudFront, Application Load Balancer, Auto Scaling Groups, AWS CLI</dd>
+<main id="main">
+<div id="top" class="wrap hero">
+  <div class="hero-grid">
+    <div>
+      <div class="eyebrow">Cloud Engineering &amp; Infrastructure</div>
+      <h1>Mohamed<br>Nasrallah</h1>
+      <p class="role">AWS · Linux · Networking · Databases</p>
+      <p class="lead">Second-year Computer Science student at Innovation University, working toward cloud engineering. I build cloud architectures, networks and Linux servers, then push them until something breaks and I can explain why.</p>
+      <div class="cta">
+        <a class="btn primary" href="#work">View work
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn accent" href="mailto:mohamednasrallah360@gmail.com">Email me</a>
+        <a class="btn" href="https://github.com/Mohamed-Nasrallah" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.1c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.7.3 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z"/></svg>GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/mohamed-nasrallah-hassan" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg>LinkedIn</a>
       </div>
-      <div class="skill-row">
-        <dt>Networking</dt>
-        <dd>VLANs and inter-VLAN routing, DHCP, DNS, NAT/PAT, ACLs, OSPF, SSH, port security, STP, Cisco Packet Tracer</dd>
+      <div class="facts">
+        <span>Innovation University · <b>Year 2</b></span>
+        <span>FCIT · Computer Science</span>
+        <span>Arabic · English</span>
+        <span>Open to <b>internships</b></span>
       </div>
-      <div class="skill-row">
-        <dt>Linux</dt>
-        <dd>Command line and file system, users and permissions, package management (Red Hat RH104 fundamentals), server environment management</dd>
+    </div>
+
+    <figure class="portrait">
+      <div class="frame"><img src="profile.jpg" alt="Mohamed Nasrallah" width="700" height="700"></div>
+      <figcaption><span>Mohamed Nasrallah</span><span>2026</span></figcaption>
+    </figure>
+  </div>
+</div>
+
+<!-- ===================== 01 ABOUT ===================== -->
+<section id="about">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-num"><b>01</b> — Profile</div>
+      <div>
+        <h2>About</h2>
+        <p class="sec-sub">Cloud infrastructure, the networks under it, and the Linux machines that run it.</p>
       </div>
-      <div class="skill-row">
-        <dt>Languages</dt>
-        <dd>Python, C++, SQL, Java, JavaScript</dd>
+    </div>
+    <div class="about">
+      <div>
+        <p>I'm in my second year of a Computer Science degree at the Faculty of Computers and Information Technology (FCIT), Innovation University, and I'm working toward cloud engineering.</p>
+        <p>Most of what I know has come from taking coursework further than it needed to go: a highly available web architecture on AWS that I stress-tested until I found what was stopping it from scaling, multi-site networks built in Cisco Packet Tracer, and Linux servers run from the command line.</p>
+        <p>I'm looking for an internship or training placement in cloud engineering and infrastructure.</p>
       </div>
-      <div class="skill-row">
-        <dt>Data</dt>
-        <dd>SQL Server, relational schema design, ERD (Oracle Academy Database Foundations)</dd>
+      <dl class="kv">
+        <div><dt>Focus</dt><dd>Cloud · Linux · Networking · Databases</dd></div>
+        <div><dt>Degree</dt><dd>B.Sc. Computer Science, Faculty of Computers and Information Technology, Innovation University</dd></div>
+        <div><dt>Year</dt><dd>Second year</dd></div>
+        <div><dt>Languages</dt><dd>Arabic (first language) · English (intermediate)</dd></div>
+        <div><dt>Based in</dt><dd>Egypt</dd></div>
+        <div><dt>Looking for</dt><dd>Internship or training placement in cloud engineering and infrastructure</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 02 PROJECTS ===================== -->
+<section id="work">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-num"><b>02</b> — Projects</div>
+      <div>
+        <h2>Projects</h2>
+        <p class="sec-sub">Coursework taken past the brief: cloud architecture, networks, databases and the things that run on them.</p>
       </div>
-      <div class="skill-row">
-        <dt>Tools</dt>
-        <dd>Git and GitHub, VS Code, Android Studio, MATLAB, OpenGL</dd>
+    </div>
+    <div class="filters" role="group" aria-label="Filter projects by type">
+      <button class="fbtn" type="button" data-filter="all" aria-pressed="true">All <i>6</i></button>
+      <button class="fbtn" type="button" data-filter="cloud" aria-pressed="false">Cloud <i>1</i></button>
+      <button class="fbtn" type="button" data-filter="software" aria-pressed="false">Software <i>3</i></button>
+      <button class="fbtn" type="button" data-filter="ai" aria-pressed="false">AI &amp; data <i>1</i></button>
+      <button class="fbtn" type="button" data-filter="systems" aria-pressed="false">Systems <i>1</i></button>
+    </div>
+    <p class="sr" id="filter-status" aria-live="polite"></p>
+
+    <div class="grid">
+      <article class="card reveal" data-cat="cloud">
+        <div class="plate"><span class="plate-kicker">Cloud · AWS</span><span class="mark">AWS</span><span class="plate-stack">EC2 · ALB · Auto Scaling · CloudWatch</span></div>
+        <div class="card-body">
+          <div class="card-top"><h3>Highly Available and Scalable Web Architecture on AWS</h3><span class="yr">Coursework</span></div>
+          <p>A web architecture that stays up and scales with demand: an Application Load Balancer distributing traffic across EC2 instances managed by an Auto Scaling Group, with CloudWatch watching server metrics. I load-tested it with ApacheBench and traced a stalled scale-out to a health-check misconfiguration, then fixed it to restore automatic scaling.</p>
+          <div class="chips"><span class="chip">AWS</span><span class="chip">EC2</span><span class="chip">ALB</span><span class="chip">Auto Scaling</span><span class="chip">CloudWatch</span><span class="chip">ApacheBench</span></div>
+          <div class="card-foot"><span class="none">Coursework · no public repository</span></div>
+        </div>
+      </article>
+
+      <article class="card reveal" data-cat="ai">
+        <div class="plate"><span class="plate-kicker">AI &amp; data · ontology</span><span class="mark">IoT</span><span class="plate-stack">OWL 2 · HermiT · Streamlit</span></div>
+        <div class="card-body">
+          <div class="card-top"><h3>IoT Hardware Compatibility Advisor</h3><span class="yr">CF321 · team</span></div>
+          <p>Models IoT hardware compatibility as an OWL 2 ontology and uses the HermiT reasoner to decide whether two components can be paired, checking logic voltage, protocol and current draw instead of relying on manual datasheet lookups. A Streamlit app lets you test a combination without touching the reasoner directly.</p>
+          <div class="chips"><span class="chip">OWL 2</span><span class="chip">HermiT</span><span class="chip">Streamlit</span><span class="chip">Python</span></div>
+          <div class="card-foot">
+            <a class="repo" href="https://iot-hardware-compatibility-advisor-iu.streamlit.app/" target="_blank" rel="noopener">Live app ↗</a>
+            <a class="repo" href="https://github.com/Mohamed-Nasrallah/IoT-Hardware-Compatibility-Advisor" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card reveal" data-cat="software">
+        <div class="plate"><span class="plate-kicker">Software · REST API</span><span class="mark">T2C</span><span class="plate-stack">Node.js · Express · SQL Server</span></div>
+        <div class="card-body">
+          <div class="card-top"><h3>Trash2Cash, a Recycling Rewards Platform</h3></div>
+          <p>A recycling rewards platform: users schedule bag pickups, follow their status, earn points and redeem vouchers, while admins manage plans, pricing, service areas, bookings and analytics. Built as an Express REST API on SQL Server with JWT authentication and a JavaScript frontend.</p>
+          <div class="chips"><span class="chip">Node.js</span><span class="chip">Express</span><span class="chip">SQL Server</span><span class="chip">JavaScript</span><span class="chip">JWT</span></div>
+          <div class="card-foot"><a class="repo" href="https://github.com/Mohamed-Nasrallah/Trash2Cash" target="_blank" rel="noopener">GitHub ↗</a></div>
+        </div>
+      </article>
+
+      <article class="card reveal" data-cat="software">
+        <div class="plate"><span class="plate-kicker">Software · Android</span><span class="mark">AM</span><span class="plate-stack">Java · Android SDK · Firebase</span></div>
+        <div class="card-body">
+          <div class="card-top"><h3>AutoMate, an Android App for Car Owners</h3><span class="yr">Team project</span></div>
+          <p>An Android app where a car owner registers their car, browses and orders spare parts from a catalogue, and asks a Gemini-powered assistant about a photo of a part. Written in Java against the Android SDK, with Firebase Authentication and Firestore.</p>
+          <div class="chips"><span class="chip">Java</span><span class="chip">Android</span><span class="chip">Firebase</span><span class="chip">Firestore</span><span class="chip">Gemini</span></div>
+          <div class="card-foot"><a class="repo" href="https://github.com/Mohamed-Nasrallah/AutoMate" target="_blank" rel="noopener">GitHub ↗</a></div>
+        </div>
+      </article>
+
+      <article class="card reveal" data-cat="software">
+        <div class="plate"><span class="plate-kicker">Software · algorithms</span><span class="mark">A*</span><span class="plate-stack">Python · A* search · Streamlit</span></div>
+        <div class="card-body">
+          <div class="card-top"><h3>AUC University Path Finder</h3></div>
+          <p>A campus navigation demo that finds the shortest walking route between two destinations with an A* search written from scratch. The map is an illustrative graph rather than official campus data, and the app shows the explored nodes so the search is visible.</p>
+          <div class="chips"><span class="chip">Python</span><span class="chip">A* search</span><span class="chip">Streamlit</span></div>
+          <div class="card-foot"><a class="repo" href="https://github.com/Mohamed-Nasrallah/AUC-University-Path-Finder" target="_blank" rel="noopener">GitHub ↗</a></div>
+        </div>
+      </article>
+
+      <article class="card reveal" data-cat="systems">
+        <div class="plate"><span class="plate-kicker">Systems · scheduling</span><span class="mark">CPU</span><span class="plate-stack">Python · Tkinter · Matplotlib</span></div>
+        <div class="card-body">
+          <div class="card-top"><h3>CPU Scheduling Simulator</h3></div>
+          <p>Simulates CPU scheduling with FCFS, SJF/SRTF and Round Robin, with an animated Gantt chart and graphs for waiting, turnaround and response times.</p>
+          <div class="chips"><span class="chip">Python</span><span class="chip">Tkinter</span><span class="chip">Matplotlib</span><span class="chip">Operating systems</span></div>
+          <div class="card-foot"><a class="repo" href="https://github.com/Mohamed-Nasrallah/CPU-Scheduling-Simulator-OS-Graphics-" target="_blank" rel="noopener">GitHub ↗</a></div>
+        </div>
+      </article>
+    </div>
+
+    <div class="also">
+      <b>Also built:</b> a hotel reception network in Cisco Packet Tracer, six VLANs with router-on-a-stick inter-VLAN routing, DHCP, DNS, OSPF, NAT/PAT and ACLs, hardened with SSH, port security and STP.
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 03 CERTIFICATES ===================== -->
+<section id="credentials">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-num"><b>03</b> — Certificates</div>
+      <div>
+        <h2>Certificates</h2>
+        <p class="sec-sub">Training with hours behind it: cloud, Linux, databases, mobile development and data.</p>
       </div>
-    </dl>
-  </section>
+    </div>
 
-  <section id="projects">
-    <h2>Projects</h2>
+    <div class="stats">
+      <div class="stat"><b>7</b><span>Certificates</span></div>
+      <div class="stat"><b>190+</b><span>Documented hours</span></div>
+      <div class="stat"><b>7</b><span>Issuing organisations</span></div>
+    </div>
 
-    <article class="card">
-      <h3>Highly Available and Scalable Web Architecture on AWS</h3>
-      <p class="meta">AWS &middot; team project &middot; coursework</p>
-      <p>A web architecture that stays up and scales with demand: an Application Load Balancer distributing traffic across EC2 instances managed by an Auto Scaling Group, with CloudWatch watching server metrics. I load-tested it with ApacheBench and traced a stalled scale-out to a health-check misconfiguration, then fixed it to restore automatic scaling.</p>
-      <p class="card-note">Coursework, no public repository</p>
-    </article>
+    <div class="certs">
+      <div class="cert head"><span>Certificate</span><span>Issuer</span><span>Date</span><span class="h">Hours</span></div>
+      <div class="cert"><span class="n">AWS Cloud Solutions Architect</span><span class="i">NTI — National Telecommunication Institute</span><span class="d">Aug – Sep 2026</span><span class="h">120 hrs</span></div>
+      <div class="cert"><span class="n">Getting Started with Linux Fundamentals (RH104, RHA, Ver. 9.1) <a href="https://www.credly.com/badges/a6103fb9-ed8b-48a9-a0c7-d72f10cb2dd2" target="_blank" rel="noopener">Verify ↗</a></span><span class="i">Red Hat Training</span><span class="d">Apr 2026</span><span class="h">16 credit hrs</span></div>
+      <div class="cert"><span class="n">Database Foundations — Award of Completion</span><span class="i">Oracle Academy</span><span class="d">May 2026</span><span class="h">—</span></div>
+      <div class="cert"><span class="n">Mobile Application Development</span><span class="i">Innovation University</span><span class="d">Oct 2025 – Jan 2026</span><span class="h">30 hrs</span></div>
+      <div class="cert"><span class="n">ISTQB Foundation Level V4.0 — From Basics to Certification</span><span class="i">ITI Mahara-Tech</span><span class="d">Dec 2026</span><span class="h">14 hrs 9 min</span></div>
+      <div class="cert"><span class="n">PRDV200 — Communicating with Data</span><span class="i">Saylor University</span><span class="d">Oct 2026</span><span class="h">9 hrs · 0.9 CEU</span></div>
+      <div class="cert"><span class="n">Fundamentals of Data Visualization — Crafting Compelling Stories with Data</span><span class="i">World Bank Group Data Academy</span><span class="d">Oct 2026</span><span class="h">—</span></div>
+    </div>
+    <p class="cert-note">The ITI line also covers three shorter software-testing courses: Introduction to Software Testing Concepts &amp; Techniques (1 hr 20 min), ISTQB Foundation Level short course (2 hrs 20 min) and Effective Test Case and Bug Report Writing (50 min).</p>
+  </div>
+</section>
 
-    <article class="card">
-      <h3>IoT Hardware Compatibility Advisor</h3>
-      <p class="meta">OWL 2 &middot; HermiT &middot; Streamlit &middot; CF321 team project</p>
-      <p>Models IoT hardware compatibility as an OWL 2 ontology and uses the HermiT reasoner to decide whether two components can be paired, checking logic voltage, protocol and current draw instead of relying on manual datasheet lookups. A Streamlit app lets you test a combination without touching the reasoner directly.</p>
-      <p class="card-links"><a href="https://github.com/Mohamed-Nasrallah/IoT-Hardware-Compatibility-Advisor">Repository</a><span class="dot">&middot;</span><a href="https://iot-hardware-compatibility-advisor-iu.streamlit.app/">Live app</a></p>
-    </article>
+<!-- ===================== 04 COMMUNITY ===================== -->
+<section id="community">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-num"><b>04</b> — Community</div>
+      <div>
+        <h2>Community &amp; events</h2>
+        <p class="sec-sub">Where I show up outside coursework.</p>
+      </div>
+    </div>
+    <div class="xp">
+      <div class="xp-item">
+        <div class="xp-when">Dec 2026</div>
+        <div>
+          <div class="xp-role">DevFest Cairo 2026</div>
+          <div class="xp-org">GDG Cairo · Certificate of Attendance</div>
+          <p>Attended the Google Developer Groups Cairo DevFest.</p>
+        </div>
+      </div>
+      <div class="xp-item">
+        <div class="xp-when">2026</div>
+        <div>
+          <div class="xp-role">First Student Forum</div>
+          <div class="xp-org">Innovation University · Certificate of Participation</div>
+          <p>Took part in the first Student Forum at Innovation University.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
-    <article class="card">
-      <h3>Trash2Cash, a Recycling Rewards Platform</h3>
-      <p class="meta">Node.js &middot; Express &middot; SQL Server &middot; JavaScript</p>
-      <p>A recycling rewards platform: users schedule bag pickups, follow their status, earn points and redeem vouchers, while admins manage plans, pricing, service areas, bookings and analytics. Built as an Express REST API on SQL Server with JWT authentication and a JavaScript frontend.</p>
-      <p class="card-links"><a href="https://github.com/Mohamed-Nasrallah/Trash2Cash">Repository</a></p>
-    </article>
+<!-- ===================== 05 SKILLS ===================== -->
+<section id="skills">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-num"><b>05</b> — Skills</div>
+      <div>
+        <h2>Skills</h2>
+        <p class="sec-sub">What I actually work with, day to day.</p>
+      </div>
+    </div>
+    <div class="skills">
+      <div class="skill">
+        <h4>Cloud — AWS</h4>
+        <div class="chips"><span class="chip">EC2</span><span class="chip">S3</span><span class="chip">VPC</span><span class="chip">IAM</span><span class="chip">RDS</span><span class="chip">CloudWatch</span><span class="chip">SNS</span><span class="chip">CloudFront</span><span class="chip">Application Load Balancer</span><span class="chip">Auto Scaling Groups</span><span class="chip">AWS CLI</span></div>
+      </div>
+      <div class="skill">
+        <h4>Networking</h4>
+        <div class="chips"><span class="chip">VLANs &amp; inter-VLAN routing</span><span class="chip">DHCP</span><span class="chip">DNS</span><span class="chip">NAT/PAT</span><span class="chip">ACLs</span><span class="chip">OSPF</span><span class="chip">SSH</span><span class="chip">Port security</span><span class="chip">STP</span><span class="chip">Cisco Packet Tracer</span></div>
+      </div>
+      <div class="skill">
+        <h4>Linux</h4>
+        <div class="chips"><span class="chip">Command line &amp; file system</span><span class="chip">Users &amp; permissions</span><span class="chip">Package management</span><span class="chip">RH104 fundamentals</span><span class="chip">Server environment management</span></div>
+      </div>
+      <div class="skill">
+        <h4>Programming</h4>
+        <div class="chips"><span class="chip">Python</span><span class="chip">C++</span><span class="chip">SQL</span><span class="chip">Java</span><span class="chip">JavaScript</span></div>
+      </div>
+      <div class="skill">
+        <h4>Data</h4>
+        <div class="chips"><span class="chip">SQL Server</span><span class="chip">Relational schema design</span><span class="chip">ERD</span><span class="chip">Oracle Database Foundations</span></div>
+      </div>
+      <div class="skill">
+        <h4>Tools</h4>
+        <div class="chips"><span class="chip">Git &amp; GitHub</span><span class="chip">VS Code</span><span class="chip">Android Studio</span><span class="chip">MATLAB</span><span class="chip">OpenGL</span></div>
+      </div>
+    </div>
+  </div>
+</section>
 
-    <article class="card">
-      <h3>AutoMate, an Android App for Car Owners</h3>
-      <p class="meta">Java &middot; Android &middot; Firebase &middot; team project</p>
-      <p>An Android app where a car owner registers their car, browses and orders spare parts from a catalogue, and asks a Gemini-powered assistant about a photo of a part. Written in Java against the Android SDK, with Firebase Authentication and Firestore.</p>
-      <p class="card-links"><a href="https://github.com/Mohamed-Nasrallah/AutoMate">Repository</a></p>
-    </article>
-
-    <article class="card">
-      <h3>AUC University Path Finder</h3>
-      <p class="meta">Python &middot; A* search &middot; Streamlit</p>
-      <p>A campus navigation demo that finds the shortest walking route between two destinations with an A* search written from scratch. The map is an illustrative graph rather than official campus data, and the app shows the explored nodes so the search is visible.</p>
-      <p class="card-links"><a href="https://github.com/Mohamed-Nasrallah/AUC-University-Path-Finder">Repository</a></p>
-    </article>
-
-    <article class="card">
-      <h3>CPU Scheduling Simulator</h3>
-      <p class="meta">Python &middot; Tkinter &middot; Matplotlib</p>
-      <p>Simulates CPU scheduling with FCFS, SJF/SRTF and Round Robin, with an animated Gantt chart and graphs for waiting, turnaround and response times.</p>
-      <p class="card-links"><a href="https://github.com/Mohamed-Nasrallah/CPU-Scheduling-Simulator-OS-Graphics-">Repository</a></p>
-    </article>
-
-    <p class="small also">Also built: a hotel reception network in Cisco Packet Tracer, six VLANs with router-on-a-stick inter-VLAN routing, DHCP, DNS, OSPF, NAT/PAT and ACLs, hardened with SSH, port security and STP.</p>
-  </section>
-
-  <section id="certifications">
-    <h2>Certifications</h2>
-    <ul class="plain">
-      <li>
-        <strong>NTI (National Telecommunication Institute): AWS Cloud Solutions Architect</strong>
-        <span class="meta">120 hours &middot; August &ndash; September 2026</span>
-        <p class="small">Practical labs on EC2, S3, VPC, IAM, RDS, CloudWatch, SNS and CloudFront, including website hosting and server administration through the AWS Management Console and AWS CLI.</p>
-      </li>
-      <li>
-        <strong>Red Hat Training: Getting Started with Linux Fundamentals (RH104, RHA, Ver. 9.1)</strong>
-        <span class="meta">16 credit hours &middot; April 2026 &middot; <a href="https://www.credly.com/badges/a6103fb9-ed8b-48a9-a0c7-d72f10cb2dd2">Verify</a></span>
-      </li>
-      <li>
-        <strong>Oracle Academy: Database Foundations (English), Award of Completion</strong>
-        <span class="meta">May 2026</span>
-      </li>
-      <li>
-        <strong>Innovation University: Mobile Application Development</strong>
-        <span class="meta">30 training hours &middot; October 2025 &ndash; January 2026</span>
-      </li>
-      <li>
-        <strong>ITI Mahara-Tech: ISTQB Foundation Level V4.0, From Basics to Certification</strong>
-        <span class="meta">14 hours 9 minutes &middot; December 2026</span>
-        <p class="small">With shorter courses in software testing: Introduction to Software Testing Concepts &amp; Techniques (1 hour 20 minutes), ISTQB Foundation Level short course (2 hours 20 minutes) and Effective Test Case and Bug Report Writing (50 minutes).</p>
-      </li>
-      <li>
-        <strong>Saylor University: PRDV200 Communicating with Data</strong>
-        <span class="meta">9 hours &middot; 0.9 CEU &middot; October 2026</span>
-      </li>
-      <li>
-        <strong>World Bank Group Data Academy: Fundamentals of Data Visualization</strong>
-        <span class="meta">Crafting Compelling Stories with Data &middot; October 2026</span>
-      </li>
-    </ul>
-  </section>
-
-  <section id="events">
-    <h2>Community &amp; Events</h2>
-    <ul class="plain">
-      <li>
-        <strong>DevFest Cairo 2026 (GDG Cairo)</strong>
-        <span class="meta">Attendee &middot; December 2026</span>
-      </li>
-      <li>
-        <strong>Innovation University Student Forum</strong>
-        <span class="meta">Certificate of Participation &middot; First Student Forum</span>
-      </li>
-    </ul>
-  </section>
-
-  <section id="contact">
-    <h2>Contact</h2>
-    <p>Open to internships and training placements in cloud engineering and infrastructure.</p>
-    <p class="buttons">
-      <a class="btn" href="mailto:mohamednasrallah360@gmail.com">Email</a>
-      <a class="btn" href="https://github.com/Mohamed-Nasrallah">GitHub</a>
-      <a class="btn" href="https://www.linkedin.com/in/mohamed-nasrallah-hassan">LinkedIn</a>
-    </p>
-  </section>
-
-  <footer>
-    <p>Mohamed Nasrallah &middot; hosted on GitHub Pages</p>
-  </footer>
-
+<!-- ===================== 06 CONTACT ===================== -->
+<section id="contact" style="border-bottom:0">
+  <div class="wrap">
+    <div class="contact-box">
+      <div>
+        <div class="sec-num" style="margin-bottom:14px"><b>06</b> — Contact</div>
+        <h2>Open to internships</h2>
+        <p>Looking for an internship or training placement in cloud engineering and infrastructure. Happy to talk about AWS, Linux, networking or anything that has to stay up.</p>
+        <div class="cta">
+          <a class="btn primary" href="mailto:mohamednasrallah360@gmail.com">Email me</a>
+          <a class="btn" href="https://github.com/Mohamed-Nasrallah" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+      <ul class="links">
+        <li><span class="k">Email</span><a href="mailto:mohamednasrallah360@gmail.com">mohamednasrallah360@gmail.com</a></li>
+        <li><span class="k">GitHub</span><a href="https://github.com/Mohamed-Nasrallah" target="_blank" rel="noopener">github.com/Mohamed-Nasrallah</a></li>
+        <li><span class="k">LinkedIn</span><a href="https://www.linkedin.com/in/mohamed-nasrallah-hassan" target="_blank" rel="noopener">in/mohamed-nasrallah-hassan</a></li>
+        <li><span class="k">Location</span><span>Egypt</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
 </main>
+
+<footer class="wrap">
+  <span>© 2026 Mohamed Nasrallah</span>
+  <span>AWS · Linux · Networking</span>
+</footer>
+
+<script>
+(function(){
+  var root=document.documentElement;
+  var btn=document.getElementById('theme-btn');
+  var meta=document.querySelector('meta[name="theme-color"]');
+  if(btn){
+    var label=function(t){
+      var d=t==='dark';
+      btn.setAttribute('aria-pressed',d?'true':'false');
+      btn.setAttribute('aria-label',d?'Switch to light mode':'Switch to dark mode');
+      btn.title=d?'Switch to light mode':'Switch to dark mode';
+      if(meta)meta.setAttribute('content',d?'#0e1116':'#ffffff');
+    };
+    var apply=function(t){
+      root.setAttribute('data-theme',t==='dark'?'dark':'light');
+      label(t);
+    };
+    apply(root.getAttribute('data-theme')==='dark'?'dark':'light');
+    btn.addEventListener('click',function(){
+      var next=root.getAttribute('data-theme')==='dark'?'light':'dark';
+      apply(next);
+      try{localStorage.setItem('theme',next);}catch(e){}
+    });
+  }
+
+  var fbtns=[].slice.call(document.querySelectorAll('.fbtn'));
+  var cards=[].slice.call(document.querySelectorAll('#work .card'));
+  var status=document.getElementById('filter-status');
+  fbtns.forEach(function(b){
+    b.addEventListener('click',function(){
+      var f=b.getAttribute('data-filter'),n=0;
+      fbtns.forEach(function(o){o.setAttribute('aria-pressed',o===b?'true':'false');});
+      cards.forEach(function(c){
+        var show=(f==='all'||c.getAttribute('data-cat')===f);
+        c.hidden=!show;
+        if(show){n++;c.classList.add('in');}
+      });
+      if(status){status.textContent=n+' projects';}
+    });
+  });
+
+  var rev=[].slice.call(document.querySelectorAll('.reveal'));
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});
+    },{rootMargin:'0px 0px -6% 0px',threshold:0.05});
+    rev.forEach(function(x){io.observe(x);});
+
+    var links={};
+    [].slice.call(document.querySelectorAll('nav a[href^="#"]')).forEach(function(a){links[a.getAttribute('href').slice(1)]=a;});
+    var io2=new IntersectionObserver(function(es){
+      es.forEach(function(en){
+        var a=links[en.target.id];
+        if(!a||!en.isIntersecting)return;
+        Object.keys(links).forEach(function(k){links[k].removeAttribute('aria-current');});
+        a.setAttribute('aria-current','true');
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    [].slice.call(document.querySelectorAll('main section[id]')).forEach(function(s){io2.observe(s);});
+  } else {
+    rev.forEach(function(x){x.classList.add('in');});
+  }
+
+  var hdr=document.querySelector('header');
+  function onScroll(){if(hdr){hdr.classList.toggle('scrolled',window.scrollY>8);}}
+  onScroll(); window.addEventListener('scroll',onScroll,{passive:true});
+})();
+</script>
 </body>
 </html>
