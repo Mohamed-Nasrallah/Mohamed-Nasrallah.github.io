@@ -199,7 +199,7 @@ html.js .filters{display:flex}
 .stat b{display:block;font-family:var(--tight);font-size:clamp(30px,3.4vw,42px);font-weight:600;letter-spacing:-.03em;line-height:1;color:var(--ink)}
 .stat span{display:block;margin-top:9px;font-family:var(--mono);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
 .certs{border:1px solid var(--line)}
-.cert{display:grid;grid-template-columns:64px 1.72fr 1fr 148px 108px;gap:16px;padding:13px 22px;border-top:1px solid var(--line-2);font-size:14.8px;align-items:center}
+.cert{display:grid;grid-template-columns:92px 1.66fr 1fr 148px 108px;gap:16px;padding:13px 22px;border-top:1px solid var(--line-2);font-size:14.8px;align-items:center}
 .cert:first-child{border-top:0}
 .cert.head{background:var(--paper-2);font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);padding:10px 22px}
 .cert .n{font-weight:500;color:var(--ink)}
@@ -211,7 +211,7 @@ html.js .filters{display:flex}
 .cert .thumb{display:block;line-height:0;aspect-ratio:auto;border-bottom:0;background:none;overflow:visible}
 .cert .thumb.empty{visibility:hidden}
 .cert .thumb a{display:block;line-height:0}
-.cert .thumb img{width:64px;height:46px;object-fit:contain;border:1px solid var(--line);border-radius:3px;display:block;background:#fff;transition:transform .16s ease,border-color .16s ease}
+.cert .thumb img{width:84px;height:60px;object-fit:contain;border:1px solid var(--line);border-radius:3px;display:block;background:#fff;transition:transform .16s ease,border-color .16s ease}
 .cert .thumb a:hover img,.cert .thumb a:focus-visible img{transform:scale(1.07);border-color:var(--accent)}
 .lightbox{position:fixed;inset:0;z-index:9999;display:none;align-items:center;justify-content:center;padding:28px;background:rgba(10,14,20,.88)}
 .lightbox.open{display:flex}
