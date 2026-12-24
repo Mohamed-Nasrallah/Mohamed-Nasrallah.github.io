@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohamed Nasrallah | Computer Science student heading toward cloud engineering</title>
+<meta name="description" content="Mohamed Nasrallah, Computer Science student at Innovation University heading toward cloud engineering. AWS, Linux and networking projects.">
+<meta property="og:title" content="Mohamed Nasrallah">
+<meta property="og:description" content="Computer Science student heading toward cloud engineering.">
+<meta property="og:image" content="profile.jpg">
+<meta property="og:type" content="profile">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="wrap">
+
+  <section class="hero">
+    <img class="avatar" src="profile.jpg" alt="Mohamed Nasrallah" width="136" height="136">
+    <div class="hero-text">
+      <h1>Mohamed Nasrallah</h1>
+      <p class="tagline">Computer Science student heading toward cloud engineering.</p>
+      <p class="hero-meta">AWS &middot; Linux &middot; Networking</p>
+      <p class="hero-links"><a href="#projects">Projects</a><span class="dot">&middot;</span><a href="#contact">Contact</a></p>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About</h2>
+    <p>I'm in my second year of a Computer Science degree at the Faculty of Computers and Information Technology (FCIT), Innovation University, and I'm working toward cloud engineering.</p>
+    <p>Most of what I know has come from taking coursework further than it needed to go: a highly available web architecture on AWS that I stress-tested until I found what was stopping it from scaling, multi-site networks built in Cisco Packet Tracer, and Linux servers run from the command line. I'm looking for an internship or training placement in cloud engineering and infrastructure.</p>
+    <p class="small">Arabic is my first language; my English is intermediate.</p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <dl class="skills">
+      <div class="skill-row">
+        <dt>Cloud (AWS)</dt>
+        <dd>EC2, S3, VPC, IAM, RDS, CloudWatch, SNS, CloudFront, Application Load Balancer, Auto Scaling Groups, AWS CLI</dd>
+      </div>
+      <div class="skill-row">
+        <dt>Networking</dt>
+        <dd>VLANs and inter-VLAN routing, DHCP, DNS, NAT/PAT, ACLs, OSPF, SSH, port security, STP, Cisco Packet Tracer</dd>
+      </div>
+      <div class="skill-row">
+        <dt>Linux</dt>
+        <dd>Command line and file system, users and permissions, package management (Red Hat RH104 fundamentals), server environment management</dd>
+      </div>
+      <div class="skill-row">
+        <dt>Languages</dt>
+        <dd>Python, C++, SQL, Java, JavaScript</dd>
+      </div>
+      <div class="skill-row">
+        <dt>Data</dt>
+        <dd>SQL Server, relational schema design, ERD (Oracle Academy Database Foundations)</dd>
+      </div>
+      <div class="skill-row">
+        <dt>Tools</dt>
+        <dd>Git and GitHub, VS Code, Android Studio, MATLAB, OpenGL</dd>
+      </div>
+    </dl>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+
+    <article class="card">
+      <h3>Highly Available and Scalable Web Architecture on AWS</h3>
+      <p class="meta">AWS &middot; team project &middot; coursework</p>
+      <p>A web architecture that stays up and scales with demand: an Application Load Balancer distributing traffic across EC2 instances managed by an Auto Scaling Group, with CloudWatch watching server metrics. I load-tested it with ApacheBench and traced a stalled scale-out to a health-check misconfiguration, then fixed it to restore automatic scaling.</p>
+      <p class="card-note">Coursework, no public repository</p>
+    </article>
+
+    <article class="card">
+      <h3>IoT Hardware Compatibility Advisor</h3>
+      <p class="meta">OWL 2 &middot; HermiT &middot; Streamlit &middot; CF321 team project</p>
+      <p>Models IoT hardware compatibility as an OWL 2 ontology and uses the HermiT reasoner to decide whether two components can be paired, checking logic voltage, protocol and current draw instead of relying on manual datasheet lookups. A Streamlit app lets you test a combination without touching the reasoner directly.</p>
+      <p class="card-links"><a href="https://github.com/Mohamed-Nasrallah/IoT-Hardware-Compatibility-Advisor">Repository</a><span class="dot">&middot;</span><a href="https://iot-hardware-compatibility-advisor-iu.streamlit.app/">Live app</a></p>
+    </article>
+
+    <article class="card">
+      <h3>Trash2Cash, a Recycling Rewards Platform</h3>
+      <p class="meta">Node.js &middot; Express &middot; SQL Server &middot; JavaScript</p>
+      <p>A recycling rewards platform: users schedule bag pickups, follow their status, earn points and redeem vouchers, while admins manage plans, pricing, service areas, bookings and analytics. Built as an Express REST API on SQL Server with JWT authentication and a JavaScript frontend.</p>
+      <p class="card-links"><a href="https://github.com/Mohamed-Nasrallah/Trash2Cash">Repository</a></p>
+    </article>
+
+    <article class="card">
+      <h3>AutoMate, an Android App for Car Owners</h3>
+      <p class="meta">Java &middot; Android &middot; Firebase &middot; team project</p>
+      <p>An Android app where a car owner registers their car, browses and orders spare parts from a catalogue, and asks a Gemini-powered assistant about a photo of a part. Written in Java against the Android SDK, with Firebase Authentication and Firestore.</p>
+      <p class="card-links"><a href="https://github.com/Mohamed-Nasrallah/AutoMate">Repository</a></p>
+    </article>
+
+    <article class="card">
+      <h3>AUC University Path Finder</h3>
+      <p class="meta">Python &middot; A* search &middot; Streamlit</p>
+      <p>A campus navigation demo that finds the shortest walking route between two destinations with an A* search written from scratch. The map is an illustrative graph rather than official campus data, and the app shows the explored nodes so the search is visible.</p>
+      <p class="card-links"><a href="https://github.com/Mohamed-Nasrallah/AUC-University-Path-Finder">Repository</a></p>
+    </article>
+
+    <article class="card">
+      <h3>CPU Scheduling Simulator</h3>
+      <p class="meta">Python &middot; Tkinter &middot; Matplotlib</p>
+      <p>Simulates CPU scheduling with FCFS, SJF/SRTF and Round Robin, with an animated Gantt chart and graphs for waiting, turnaround and response times.</p>
+      <p class="card-links"><a href="https://github.com/Mohamed-Nasrallah/CPU-Scheduling-Simulator-OS-Graphics-">Repository</a></p>
+    </article>
+
+    <p class="small also">Also built: a hotel reception network in Cisco Packet Tracer, six VLANs with router-on-a-stick inter-VLAN routing, DHCP, DNS, OSPF, NAT/PAT and ACLs, hardened with SSH, port security and STP.</p>
+  </section>
+
+  <section id="certifications">
+    <h2>Certifications</h2>
+    <ul class="plain">
+      <li>
+        <strong>NTI (National Telecommunication Institute): AWS Cloud Solutions Architect</strong>
+        <span class="meta">120 hours &middot; August &ndash; September 2026</span>
+        <p class="small">Practical labs on EC2, S3, VPC, IAM, RDS, CloudWatch, SNS and CloudFront, including website hosting and server administration through the AWS Management Console and AWS CLI.</p>
+      </li>
+      <li>
+        <strong>Red Hat Training: Getting Started with Linux Fundamentals (RH104, RHA, Ver. 9.1)</strong>
+        <span class="meta">16 credit hours &middot; April 2026 &middot; <a href="https://www.credly.com/badges/a6103fb9-ed8b-48a9-a0c7-d72f10cb2dd2">Verify</a></span>
+      </li>
+      <li>
+        <strong>Oracle Academy: Database Foundations (English), Award of Completion</strong>
+        <span class="meta">May 2026</span>
+      </li>
+      <li>
+        <strong>Innovation University: Mobile Application Development certificate</strong>
+      </li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Open to internships and training placements in cloud engineering and infrastructure.</p>
+    <p class="buttons">
+      <a class="btn" href="mailto:mohamednasrallah360@gmail.com">Email</a>
+      <a class="btn" href="https://github.com/Mohamed-Nasrallah">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/mohamed-nasrallah-hassan">LinkedIn</a>
+    </p>
+  </section>
+
+  <footer>
+    <p>Mohamed Nasrallah &middot; hosted on GitHub Pages</p>
+  </footer>
+
+</main>
+</body>
+</html>
