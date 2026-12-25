@@ -103,6 +103,10 @@ nav a[aria-current="true"]{color:var(--accent);border-color:var(--accent)}
   nav ul{display:flex;flex-wrap:wrap;gap:8px 18px;white-space:normal;padding-bottom:0}
   nav a{font-size:13px;padding-bottom:2px}
 }
+@media(max-width:520px){
+  nav ul{gap:6px 11px}
+  nav a{font-size:12px}
+}
 .nav-cta .short{display:none}
 @media(max-width:640px){
   .bar{gap:10px}
