@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=3">
+<link rel="stylesheet" href="styles.css?v=4">
 <meta property="og:title" content="Mohamed Nasrallah — cloud engineering">
 <meta property="og:description" content="Computer Science student at Innovation University working toward cloud engineering: AWS, Linux, networking.">
 <meta property="og:image" content="profile.jpg">
@@ -164,7 +164,7 @@
       </article>
 
       <article class="card reveal" data-cat="software">
-        <a class="thumb" href="img/proj-automate.jpg" target="_blank" rel="noopener"><img src="img/proj-automate.jpg" alt="The AutoMate repository home page on GitHub: project name, description, file list and README" width="1200" height="750" loading="lazy" decoding="async"><span class="tag">GitHub</span></a>
+        <a class="thumb" href="img/proj-automate.jpg?v=2" target="_blank" rel="noopener"><img src="img/proj-automate.jpg?v=2" alt="AutoMate project image: the blue AutoMate logo beside a car with its body panels and spare parts laid out around it" width="1200" height="750" loading="lazy" decoding="async"><span class="tag">Project image</span></a>
         <div class="card-body">
           <div class="card-top"><h3>AutoMate, an Android App for Car Owners</h3><span class="yr">Team project</span></div>
           <p>An Android app where a car owner registers their car, browses and orders spare parts from a catalogue, and asks a Gemini-powered assistant about a photo of a part. Written in Java against the Android SDK, with Firebase Authentication and Firestore.</p>
@@ -184,7 +184,13 @@
       </article>
 
       <article class="card reveal" data-cat="systems">
-        <a class="thumb" href="img/proj-cpu.jpg" target="_blank" rel="noopener"><img src="img/proj-cpu.jpg" alt="The CPU Scheduling Simulator repository home page on GitHub: project name, description, file list and README" width="1200" height="750" loading="lazy" decoding="async"><span class="tag">GitHub</span></a>
+        <div class="thumb tile">
+          <div class="tile-in">
+            <span class="tile-k">Local build</span>
+            <span class="tile-t">Python and Tkinter desktop app</span>
+            <span class="tile-s">No public deployment to screenshot</span>
+          </div>
+        </div>
         <div class="card-body">
           <div class="card-top"><h3>CPU Scheduling Simulator</h3></div>
           <p>Simulates CPU scheduling with FCFS, SJF/SRTF and Round Robin, with an animated Gantt chart and graphs for waiting, turnaround and response times.</p>
@@ -342,7 +348,7 @@
         <h2>Open to internships</h2>
         <p>Looking for an internship or training placement in cloud engineering and infrastructure. Happy to talk about AWS, Linux, networking or anything that has to stay up.</p>
         <div class="cta">
-          <a class="btn primary" href="mailto:mohamednasrallah360@gmail.com">Email me</a>
+          <a class="btn primary" id="email-cta" href="mailto:mohamednasrallah360@gmail.com?subject=Portfolio%20contact">Email me</a>
           <a class="btn" href="cv.pdf" download>Download CV</a>
           <a class="btn" href="https://github.com/Mohamed-Nasrallah" target="_blank" rel="noopener">GitHub</a>
         </div>
@@ -457,6 +463,43 @@
     if (e.target === lb || e.target.classList.contains('lb-close')) close();
   });
   document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && lb.classList.contains('open')) close(); });
+})();
+</script>
+<div class="mailtoast" id="mailtoast" role="status" aria-live="polite">
+  <span class="mt-msg">Mail app did not open?</span>
+  <button type="button" class="mini" id="copy-mail" data-addr="mohamednasrallah360@gmail.com">Copy address</button>
+  <a class="mini" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=mohamednasrallah360@gmail.com&amp;su=Portfolio%20contact" target="_blank" rel="noopener">Open in Gmail</a>
+  <button type="button" class="x" id="mailtoast-x" aria-label="Dismiss">&times;</button>
+</div>
+<script>
+(function(){
+  var btn=document.getElementById('email-cta'), box=document.getElementById('mailtoast');
+  if(!btn||!box) return;
+  var copyBtn=document.getElementById('copy-mail'), x=document.getElementById('mailtoast-x'), t;
+  function hide(){ box.classList.remove('on'); }
+  function show(){ box.classList.add('on'); clearTimeout(t); t=setTimeout(hide,9000); }
+  btn.addEventListener('click',function(){
+    setTimeout(function(){ if(document.hasFocus()) show(); },1100);
+  });
+  if(copyBtn){
+    var reset=function(){ setTimeout(function(){ copyBtn.textContent='Copy address'; },2400); };
+    var fallback=function(){
+      var ta=document.createElement('textarea');
+      ta.value=copyBtn.getAttribute('data-addr'); ta.setAttribute('readonly','');
+      ta.style.position='fixed'; ta.style.top='-1000px';
+      document.body.appendChild(ta); ta.select();
+      var ok=false; try{ ok=document.execCommand('copy'); }catch(e){}
+      document.body.removeChild(ta);
+      if(ok){ copyBtn.textContent='Copied'; reset(); } else { copyBtn.textContent=copyBtn.getAttribute('data-addr'); }
+    };
+    copyBtn.addEventListener('click',function(){
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(copyBtn.getAttribute('data-addr')).then(function(){ copyBtn.textContent='Copied'; reset(); }, fallback);
+      } else { fallback(); }
+    });
+  }
+  if(x) x.addEventListener('click',hide);
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') hide(); });
 })();
 </script>
 </body>
