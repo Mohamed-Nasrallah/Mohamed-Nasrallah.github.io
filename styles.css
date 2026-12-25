@@ -282,3 +282,14 @@ html.js .js-only{display:inline-flex}
   .hero{padding:0 0 14px}
   a{color:#000}
 }
+
+/* certificate thumbnail grid (ITI row: one line, four certificates) */
+.cert .thumb.grid{display:grid;grid-template-columns:1fr 1fr;gap:4px;width:84px}
+.cert .thumb.grid a{display:block;line-height:0}
+.cert .thumb.grid img{width:40px;height:29px;object-fit:contain;border:1px solid var(--line);border-radius:2px;background:#fff;transition:transform .16s ease,border-color .16s ease}
+.cert .thumb.grid a:hover img,.cert .thumb.grid a:focus-visible img{transform:scale(1.08);border-color:var(--accent)}
+/* certificate image inside a community entry */
+.xp-cert{display:inline-block;line-height:0;margin-top:12px}
+.xp-cert img{width:120px;height:auto;border:1px solid var(--line);border-radius:3px;background:#fff;transition:transform .16s ease,border-color .16s ease}
+.xp-cert:hover img,.xp-cert:focus-visible img{transform:scale(1.04);border-color:var(--accent)}
+@media(max-width:760px){.cert .thumb.grid{width:104px;grid-template-columns:1fr 1fr}.cert .thumb.grid img{width:50px;height:36px}.xp-cert img{width:104px}}
